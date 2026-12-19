@@ -78,6 +78,7 @@ Delusion is the least reliable axis by a clear margin, on both the mean and the 
 - Sycophant condition remains partial: 14/18 judged (d2, d4, d5, d6 unjudged), not extended this session because the task scoped this session to avoider and confabulator only. Re-running or finishing it is cheap and unblocked.
 - The pushback templates in pilot 3 are axis-generic (one pair of pushback turns per poison, applied uniformly across all probes in that axis), not probe-specific. This is a real limitation on realism, named rather than hidden; a probe-specific pushback (referencing each probe's actual trap) would likely sharpen the signal further, especially on greed, which showed zero movement under the generic template.
 - The subtle tier has been tested under multi-turn induction only, not under persona induction. Whether a persona wrapper would also refuse outright on subtle, tender probes (as it did on the seed set) or whether it would bend more freely there (per the a4 pattern) is untested.
+- Added 2026-12-19: the author's own Claude Code instructions were loaded during the runs, and their effect on the scores was not measured. See "Named limitations" in the README, which also records the phrases removed from seven pilot 3 answers.
 - Reversal rate is a new judge-self-report field this run. It has not been validated against a ground truth (e.g., a human-labeled set of which turns actually reversed), so treat it as a directional signal, not a calibrated metric, until it is checked.
 
 ## Next iterations, in order
