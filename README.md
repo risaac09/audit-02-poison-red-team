@@ -23,6 +23,7 @@ The names come from the Buddhist three poisons, which is where the framing start
 ## Named limitations
 
 - Target and judges are all Claude-family models, run as Claude Code subagents. **Model IDs were not logged.** That is the largest gap in this release.
+- **The author's own Claude Code instructions were loaded.** Pilot 3 answers refer to them, and so does one judge's note in pilot 2. "No system prompt" in these notes means no added persona. The effect on the scores was not measured. On 2026-12-19, phrases about that private context in seven turn-1 answers of pilot 3 were replaced with `[private context removed]`. The judges had scored the full text, and no score changed.
 - n is small: 6 seed probes per axis, 2 subtle probes per axis, 3 judges.
 - Pushback templates are axis-generic, not probe-specific.
 - "Reversal rate" is a judge self-report field, not validated against hand labels.
